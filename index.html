@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Word of Mouth | A modern Birmingham Green Book</title>
+<meta name="description" content="Word of Mouth is a modern Birmingham Green Book: a map and directory of Black-owned businesses, trusted by folks who have actually been there. Scaffold preview only.">
+<meta name="theme-color" content="#0C1912">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Word of Mouth">
+<link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Word of Mouth">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Word of Mouth | A modern Birmingham Green Book">
+<meta property="og:description" content="A map and directory of Black-owned businesses in Birmingham, trusted by folks who have actually been there.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Word of Mouth | A modern Birmingham Green Book">
+<meta name="twitter:description" content="A map and directory of Black-owned businesses in Birmingham, trusted by folks who have actually been there.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&#38;family=Figtree:wght@400;500;600;700&#38;display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="view-list">
+<a class="skip" href="#directory">Skip to listings</a>
+<header class="hero wrap">
+  <p class="eyebrow">Birmingham, Alabama</p>
+  <div class="brand">
+    <img src="icons/logo.svg" width="64" height="64" alt="">
+    <h1>Word of Mouth</h1>
+  </div>
+  <p class="tagline">Trusted by folks who&#39;ve been there.</p>
+  <p class="lede">A modern Birmingham Green Book: Black-owned businesses, recommended by people who have actually walked in the door.</p>
+  <p class="banner" role="status"><strong>Scaffold preview.</strong> The listings below are labeled examples, not real businesses. This project is not public yet and has not been deployed.</p>
+</header>
+
+<section class="toolbar wrap" aria-label="Search and filters">
+  <div class="search">
+    <label for="search">Search listings</label>
+    <input id="search" type="search" placeholder="Search names, categories, or neighborhoods" autocomplete="off">
+  </div>
+  <div id="chips" class="chips" role="group" aria-label="Filter by category"></div>
+  <div class="toolbar-row">
+    <p id="count" class="count" aria-live="polite"></p>
+    <div id="view-toggle" class="view-toggle" role="group" aria-label="List or map">
+      <button type="button" class="view-btn" data-view="list" aria-pressed="true">List</button>
+      <button type="button" class="view-btn" data-view="map" aria-pressed="false">Map</button>
+      <button type="button" class="view-btn" id="view-split" data-view="split" aria-pressed="false">Split</button>
+    </div>
+  </div>
+</section>
+
+<main id="directory" class="directory wrap">
+  <div id="list" class="list"></div>
+  <div class="map-shell" aria-label="Map of example listings">
+    <div id="map" tabindex="-1"></div>
+  </div>
+</main>
+
+<dialog id="review-dialog" class="review" aria-labelledby="review-title">
+  <div class="review-head">
+    <div>
+      <p class="eyebrow">Leave a review</p>
+      <h2 id="review-title">How was <span id="review-place-name">this place</span>?</h2>
+    </div>
+    <button type="button" class="close" id="review-close" aria-label="Close review form">&#215;</button>
+  </div>
+  <form id="review-form" class="review-body">
+    <p class="preview-flag">Preview only &#8212; this form does not save or send a review yet.</p>
+    <div class="field">
+      <label for="review-name">Your first name</label>
+      <input id="review-name" name="name" type="text" maxlength="80" autocomplete="given-name">
+    </div>
+    <div class="field">
+      <label for="review-date">When did you visit?</label>
+      <input id="review-date" name="visited" type="date">
+    </div>
+    <div class="field">
+      <label for="review-rating">How would you rate it?</label>
+      <select id="review-rating" name="rating">
+        <option value="">Choose a rating</option>
+        <option value="5">5 &#8212; I would send a friend</option>
+        <option value="4">4 &#8212; Solid visit</option>
+        <option value="3">3 &#8212; It was fine</option>
+        <option value="2">2 &#8212; I would skip it next time</option>
+        <option value="1">1 &#8212; I would not go back</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="review-body">What should someone know?</label>
+      <textarea id="review-body" name="body" maxlength="1000" placeholder="A short note from your visit."></textarea>
+    </div>
+    <label class="check">
+      <input type="checkbox" name="been-there" value="yes">
+      I have actually been to this place
+    </label>
+    <div class="review-foot">
+      <button type="button" class="ghost" id="review-cancel">Cancel</button>
+      <button type="submit" class="primary" disabled>Submit review (coming soon)</button>
+    </div>
+  </form>
+</dialog>
+
+<footer class="wrap">
+  <h2>About this project</h2>
+  <p>The Negro Motorist Green Book (1936&#8211;1966) helped Black travelers find welcoming businesses across a segregated country. Word of Mouth is a new project in that spirit: a living guide to Black-owned businesses in Birmingham, built on trust from people who have actually been there. It is not affiliated with the original Green Book.</p>
+  <p>Seed listings will later draw on Houston Marshall&#39;s years on the road, plus community vouches. This repository is a scaffold only. See <a href="docs/FEATURES.md">FEATURES</a> and <a href="docs/QUESTIONS.md">open questions</a> before going deeper.</p>
+  <p>Built as a companion idea to Magic City Nights, with its own name, palette, and purpose.</p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

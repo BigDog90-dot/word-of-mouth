@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Word of Mouth",
+  "short_name": "Word of Mouth",
+  "description": "A modern Birmingham Green Book: trusted, verified Black-owned businesses.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0C1912",
+  "theme_color": "#0C1912",
+  "categories": [
+    "lifestyle",
+    "food",
+    "navigation",
+    "travel"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
